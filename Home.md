@@ -11,5 +11,6 @@ Projekte/Infrastruktur bzw. dessen Repositories die von mehreren Projekten genut
 - [archilab-jenkins](https://github.com/Archi-Lab/archilab-jenkins)
 - [archilab-graylog](https://github.com/Archi-Lab/archilab-graylog)
 - [archilab-backup](https://github.com/Archi-Lab/archilab-backup)
+- [archilab-pre-commit-hooks](https://github.com/Archi-Lab/archilab-pre-commit-hooks)
 
 Die Dokumentation dieser Projekte befindet sich in der Readme-Datei im jeweiligen Repository.
